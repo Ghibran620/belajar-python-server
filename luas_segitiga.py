@@ -13,4 +13,4 @@ else:
 
 print("Alas   :", alas, "cm")
 print("Tinggi :", tinggi, "cm")
-print("Luas segitiga =", luas_segitiga(alas, tinggi), "cm2")
+print("Hasil perhitungan luas segitiga adalah", luas_segitiga(alas, tinggi), "cm2")
